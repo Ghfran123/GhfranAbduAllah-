@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+.main-header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 18px 0;
+  width: 100%;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* الشعار */
+.logo img {
+  height: 60px;
+}
+
+/* روابط التنقل */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: #203565;
+  transition: color 0.25s ease;
+  position: relative;
+}
+
+/* تأثير Hover أنيق */
+.nav-links a:hover {
+  color: #0a3cff;
+}
+
+/* خط صغير تحت الرابط عند المرور */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -6px;
+  right: 0;
+  background: #203565;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* الخدمات */
+
+.services{
+display:flex;
+justify-content:center;
+margin-top:80px;
+}
+
+.service-box{
+width:320px;
+text-align:center;
+}
+
+.service-image{
+width:100%;
+height:220px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.service-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.service-box h2{
+margin-top:20px;
+color:#203565;
+}
+
+.service-box ul{
+list-style:none;
+padding:0;
+margin-top:15px;
+}
+
+.service-box li{
+margin:8px 0;
+font-size:17px;
+}
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسويق الاستراتيجي</title>
+</head>
+<body>
+      <!-- شريط التنقل -->
+<header class="main-header">
+  <div class="container header-content">
+
+    <!-- الشعار -->
+    <div class="logo">
+      <img src="GGH.png" alt="Logo">
+    </div>
+
+    <!-- القائمة -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="whoAreWe.html">من نحن؟</a></li>
+        <li><a href="index.html#contact">تواصل</a></li>
+        <li><a href="index.html#Plans">الباقات</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="services" class="container">
+<div class="services">
+<div class="service-box">
+<div class="service-image">
+<img src="marketing.png" alt="marketing">
+</div>
+
+<h2>التسويق الاستراتيجي</h2>
+<ul>
+<li>إدارة المحتوى و المنصات</li>
+<li>بناء خطة تسويقية واضحة</li>
+<li>تحديد الفئة المستهدفة بدقة</li>
+<li>صناعة الأفكار و الحملات</li>
+</ul>
+</div>
+</div>
+</section>
+    
+</body>
+</html>
